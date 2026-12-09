@@ -1,0 +1,11 @@
+Central Perfumera Academy 2.0 — Proyecto Android
+1. Descomprime el ZIP.
+2. Abre la carpeta AcademyAndroid en Android Studio (Open).
+3. Permite instalar SDK 35 y sincronizar Gradle (JDK 17).
+4. Build > Generate App Bundles or APKs > Generate APKs (o Build APK(s)).
+5. El APK debug se genera en app/build/outputs/apk/debug/app-debug.apk.
+6. Copia al teléfono e instala autorizando la fuente si Android lo solicita.
+La compilación inicial requiere internet. La app no solicita permiso de internet.
+Proyecto WebView con banco HTML incluido. No compilado ni probado en Android.
+Los datos de Chrome no se transfieren automáticamente: exporta JSON desde la versión anterior e importa en la app.
+Los perfiles y preguntas conservan las limitaciones de la versión 2.0. Respaldo periódico solo mientras la app está activa.
